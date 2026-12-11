@@ -1,0 +1,6 @@
+{
+  "name": "MikroTik hAP ax² PCC & CoDel Studio",
+  "description": "Generator konfigurasi RouterOS v7 untuk MikroTik hAP ax² dengan Load Balancing PCC, Bridge Hotspot, Redirect OpenDNS Port 443, dan Queue Tree FQ-CoDel Free Fire dengan monitoring real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
